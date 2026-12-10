@@ -5,19 +5,10 @@
 <meta name="theme-color" content="#10243d">
 <meta name="description" content="BharatOps is building a simpler, connected business operating platform for Indian MSMEs.">
 <title>BharatOps | Business Operations, Connected</title>
-<style>
-::root {--navy: #123B66;--teal: #159B72;--ink: #17283D;--muted: #637286;--line: #E2EAF0;--orange: #F39A1B;--mint: #EAF6F0;--light-blue: #F2F6FA;}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.top{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;font-size:23px;color:var(--navy);letter-spacing:-.6px}.brand b{display:inline-grid;place-items:center;background:linear-gradient(140deg,#19b79c,#126b8c);color:white;border-radius:10px;width:34px;height:34px;margin-right:9px}.links{display:flex;gap:25px;font-size:14px;font-weight:650;color:#536276}.links a:hover{color:var(--teal)}.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--teal);color:white;font-weight:750;font-size:14px;border:0;cursor:pointer}.btn.alt{background:white;color:var(--navy);border:1px solid #dce4eb}.menu{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
+<style>:root {--navy: #123B66;--teal: #159B72;--ink: #17283D;--muted: #637286;--line: #E2EAF0;--orange: #F39A1B;--mint: #EAF6F0;--light-blue: #F2F6FA;}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.top{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;font-size:23px;color:var(--navy);letter-spacing:-.6px}.brand b{display:inline-grid;place-items:center;background:linear-gradient(140deg,#19b79c,#126b8c);color:white;border-radius:10px;width:34px;height:34px;margin-right:9px}.links{display:flex;gap:25px;font-size:14px;font-weight:650;color:#536276}.links a:hover{color:var(--teal)}.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--teal);color:white;font-weight:750;font-size:14px;border:0;cursor:pointer}.btn.alt{background:white;color:var(--navy);border:1px solid #dce4eb}.menu{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
 
 .hero {padding: 82px 0;background:radial-gradient(ellipse at 85% 10%, rgba(21,155,114,0.12), transparent 35%),radial-gradient(ellipse at 5% 90%, rgba(243,154,27,0.07), transparent 30%),linear-gradient(120deg, #F2F6FA 0%, #FFFFFF 55%, #EAF6F0 100%);
-}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}
-.pill {
-  display: inline-block;
-  background: #EAF6F0;
-  color: #159B72;
-  padding: 7px 12px;
-  border-radius: 30px;
-  font-size: 12px;
-  font-weight: 850;
+}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}.pill { display:inline-block; background: #EAF6F0;color: #159B72;padding: 7px 12px;border-radius: 30px; font-size: 12px; font-weight: 850;
   letter-spacing: .08em;
   text-transform: uppercase;
 }
@@ -46,5 +37,5 @@ const menu=document.getElementById("menu"),links=document.getElementById("links"
 menu.addEventListener("click",()=>links.classList.toggle("open"));
 links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>links.classList.remove("open")));
 document.getElementById("year").textContent=new Date().getFullYear();
-document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDefault();if(CONTACT_EMAIL==="REPLACE_WITH_YOUR_EMAIL"){alert("Please add your business email in the CONTACT_EMAIL setting in index.html before using the contact form.");return;}const v=id=>document.getElementById(id).value;const subject=encodeURIComponent("BharatOps website enquiry — "+v("name"));const body=encodeURIComponent("Name: "+v("name")+"\nOrganisation: "+v("company")+"\nEmail: "+v("email")+"\nType: "+v("type")+"\n\nMessage:\n"+v("message"));location.href="mailto:"+CONTACT_EMAIL+"?subject="+subject+"&body="+body;});
+document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDefault();if(CONTACT_EMAIL==="ROHITMCCURTIS@GMAIL.COM"){alert("Please add your business email in the CONTACT_EMAIL setting in index.html before using the contact form.");return;}const v=id=>document.getElementById(id).value;const subject=encodeURIComponent("BharatOps website enquiry — "+v("name"));const body=encodeURIComponent("Name: "+v("name")+"\nOrganisation: "+v("company")+"\nEmail: "+v("email")+"\nType: "+v("type")+"\n\nMessage:\n"+v("message"));location.href="mailto:"+CONTACT_EMAIL+"?subject="+subject+"&body="+body;});
 </script></body></html>
