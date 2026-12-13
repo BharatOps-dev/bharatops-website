@@ -1,46 +1,792 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#10243d">
-<meta name="description" content="BharatOps is building a simpler, connected business operating platform for Indian MSMEs.">
-<title>BharatOps | Business Operations, Connected</title>
-<style>:root {--navy: #123B66;--teal: #159B72;--ink: #17283D;--muted: #637286;--line: #E2EAF0;--orange: #F39A1B;--mint: #EAF6F0;--light-blue: #F2F6FA;}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}.top{position:sticky;top:0;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line);z-index:5}nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:900;font-size:23px;color:var(--navy);letter-spacing:-.6px}.brand b{display:inline-grid;place-items:center;background:linear-gradient(140deg,#19b79c,#126b8c);color:white;border-radius:10px;width:34px;height:34px;margin-right:9px}.links{display:flex;gap:25px;font-size:14px;font-weight:650;color:#536276}.links a:hover{color:var(--teal)}.btn{display:inline-block;padding:12px 18px;border-radius:10px;background:var(--teal);color:white;font-weight:750;font-size:14px;border:0;cursor:pointer}.btn.alt{background:white;color:var(--navy);border:1px solid #dce4eb}.menu{display:none;background:none;border:0;font-size:25px;color:var(--navy)}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>BharatOps | Business Operations, Connected</title>
+  <meta name="description" content="BharatOps is building a simpler, connected business operating platform for Indian MSMEs.">
+  <meta name="theme-color" content="#0C2340">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="BharatOps | Business Operations, Connected">
+  <meta property="og:description" content="BharatOps is building a simpler, connected business operating platform for Indian MSMEs.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123B66'/%3E%3Ctext x='32' y='47' font-family='Arial,Helvetica,sans-serif' font-size='40' font-weight='700' text-anchor='middle' fill='white'%3EB%3C/text%3E%3Cpath d='M44 0h10v24l-5-4-5 4z' fill='%23F39A1B'/%3E%3C/svg%3E">
 
-.hero {padding: 82px 0;background:radial-gradient(ellipse at 85% 10%, rgba(21,155,114,0.12), transparent 35%),radial-gradient(ellipse at 5% 90%, rgba(243,154,27,0.07), transparent 30%),linear-gradient(120deg, #F2F6FA 0%, #FFFFFF 55%, #EAF6F0 100%);
-}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:45px;align-items:center}.pill { display:inline-block; background: #EAF6F0;color: #159B72;padding: 7px 12px;border-radius: 30px; font-size: 12px; font-weight: 850;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-h1{font-size:clamp(42px,5.5vw,66px);line-height:1.08;letter-spacing:-2px;color:var(--navy);margin:22px 0}h1 span{color:var(--teal)}.lead{font-size:18px;color:var(--muted);max-width:610px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.note{font-size:12px;color:#8491a0;margin-top:17px}
-.mock{padding:24px;background:linear-gradient(140deg,#eef7fc,#effaf6);border:1px solid #e1eaf0;border-radius:25px;box-shadow:0 18px 45px #10243d14;position:relative}.dash{background:white;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 12px 30px #10243d14}.dashhead{padding:15px 18px;background:#f8fafc;border-bottom:1px solid var(--line);font-size:13px;font-weight:800;color:var(--navy)}.dashbody{padding:17px}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:10px 0 17px}.metric{background:#f4f8fb;border-radius:10px;padding:12px}.metric strong{display:block;font-size:22px;color:var(--navy)}.metric small{font-size:10px;color:#7c8998}.vendor{display:flex;align-items:center;gap:10px;border:1px solid #edf1f5;border-radius:10px;padding:10px;margin-top:8px;font-size:12px}.ico{width:30px;height:30px;display:grid;place-items:center;background:#e1f5ef;color:#118b7c;border-radius:9px;font-weight:900}.vendor small{display:block;color:#8a97a6}.status{margin-left:auto;color:var(--teal);font-weight:800;font-size:10px}.float{position:absolute;background:white;padding:10px 13px;border:1px solid var(--line);border-radius:11px;box-shadow:0 8px 22px #10243d17;font-size:12px;font-weight:800}.f1{top:10px;right:-12px}.f2{bottom:10px;left:-12px}.mock-label{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:18px;font-size:12px;font-weight:800;color:var(--navy)}.mock-status{font-size:11px;color:var(--teal);font-weight:750}
-section{padding:76px 0}.pale{background:#f7fafc}.head{text-align:center;max-width:760px;margin:0 auto 38px}.kicker{color:var(--teal);font-size:12px;font-weight:850;letter-spacing:.1em;text-transform:uppercase}.head h2{font-size:clamp(29px,3.5vw,42px);line-height:1.16;letter-spacing:-1px;color:var(--navy);margin:10px 0}.head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.card{padding:24px;border:1px solid var(--line);border-radius:17px;background:white}.symbol{width:43px;height:43px;border-radius:12px;background:#eaf3fb;display:grid;place-items:center;font-size:21px}.card h3{color:var(--navy);font-size:18px;margin:15px 0 6px}.card p{font-size:14px;color:var(--muted);margin:0}.solution .card:nth-child(2){background:#f0faf7}.solution .card:nth-child(3){background:#fff9ed}.dark{background:var(--navy);color:white}.dark .head h2{color:white}.dark .head p{color:#c1ccda}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:19px;border:1px solid #ffffff30;background:#ffffff0c;border-radius:14px;text-align:center;font-size:13px;color:#e1e8ef}.step b{display:block;color:#74dbc8;margin-bottom:6px}.audiences{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.aud{padding:19px;border:1px solid var(--line);border-radius:14px;text-align:center;font-size:14px;font-weight:750;color:var(--navy)}.aud span{display:block;font-size:25px;margin-bottom:5px}.road{max-width:800px;margin:auto;display:grid;gap:11px}.roaditem{display:flex;gap:15px;padding:17px 19px;background:white;border:1px solid var(--line);border-radius:13px}.num{width:29px;height:29px;flex:0 0 29px;border-radius:50%;display:grid;place-items:center;background:#e2f5ef;color:#0b8979;font-weight:900}.roaditem b{color:var(--navy)}.roaditem p{font-size:13px;color:var(--muted);margin:3px 0 0}.banner{background:linear-gradient(120deg,#123052,#1b5272);border-radius:22px;padding:40px;color:white;display:flex;justify-content:space-between;align-items:center;gap:25px}.banner h2{font-size:clamp(27px,3vw,38px);line-height:1.15;margin:0 0 8px}.banner p{color:#d3e0e9;margin:0}.banner .btn{background:white;color:var(--navy);white-space:nowrap}
-.contactgrid{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px}.contactgrid h2{font-size:35px;line-height:1.15;color:var(--navy);margin:10px 0}.contactgrid p{color:var(--muted)}form{background:white;padding:23px;border:1px solid var(--line);border-radius:17px;box-shadow:0 10px 30px #10243d0c}.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field{margin-bottom:13px}.field label{display:block;font-size:12px;font-weight:800;margin-bottom:5px;color:#405169}.field input,.field textarea,.field select{width:100%;padding:11px 12px;border:1px solid #dce4eb;border-radius:8px;font:inherit;font-size:14px}.field textarea{min-height:100px}.hint{font-size:11px;color:#8793a1}footer{background:#0c1d31;color:#c5d0dc;padding:27px 0}.foot{display:flex;justify-content:space-between;gap:20px;align-items:center}.foot b{color:white}.foot small{color:#9aa9b9}
-@media(max-width:800px){.hero-grid{gap:32px}.mock{max-width:600px;width:100%;margin:0 auto}.f1{right:4px}.f2{left:4px}.links{display:none;position:absolute;top:72px;left:0;right:0;padding:20px;background:white;border-bottom:1px solid var(--line);flex-direction:column}.links.open{display:flex}.menu{display:block}.navcta{display:none}.hero-grid,.contactgrid{grid-template-columns:1fr}.mock{max-width:600px;width:100%;margin:auto}.cards{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.banner{align-items:flex-start;flex-direction:column}}
-@media(max-width:540px){.mock-label{font-size:10px}.mock-status{font-size:10px}.float{font-size:10px;padding:8px 10px}.wrap{width:calc(100% - 30px)}.hero{padding:50px 0}.lead{font-size:16px}.mock{padding:14px}.cards,.steps{grid-template-columns:1fr}.audiences{grid-template-columns:1fr 1fr}section{padding:58px 0}.banner{padding:28px 22px}.row{grid-template-columns:1fr}.foot{align-items:flex-start;flex-direction:column}}
-.brand img {  height: 55px;  width: auto;  display: block;  object-fit: contain;}</style></head><body><header class="top"><div class="wrap"><nav><a class="brand" href="#home"><img src="bharatops-logo.png.png" alt="BharatOps Logo">
-</a><div class="links" id="links"><a href="#problem">The Problem</a><a href="#approach">Our Approach</a><a href="#who">Who We Serve</a><a href="#vision">Our Vision</a><a href="#contact">Contact</a></div><a class="btn navcta" href="#contact">Get in touch</a><button class="menu" id="menu" aria-label="Toggle navigation">☰</button></nav></div></header>
-<main>
-<section class="hero" id="home"><div class="wrap hero-grid"><div><span class="pill">Building for Indian MSMEs</span><h1>Business operations,<br><span>connected.</span></h1><p class="lead">BharatOps is building a simpler business operating platform that brings customers, suppliers and everyday workflows together — helping growing businesses move beyond scattered tools and manual coordination.</p><div class="actions"><a class="btn" href="#contact">Talk to us →</a><a class="btn alt" href="#approach">Explore our approach</a></div><p class="note">An early-stage technology initiative focused on practical, connected operations for Indian MSMEs.</p></div>
-<div class="mock">
-  <div class="mock-label">
-    
-    <span class="mock-status">● Connected operations</span>
-  </div>
-  <div class="dash"><div class="dashhead">Business overview</div><div class="dashbody"><small style="color:#78879a;font-weight:800">YOUR BUSINESS NETWORK</small><div class="metrics"><div class="metric"><strong>08</strong><small>Product suppliers</small></div><div class="metric"><strong>05</strong><small>Service partners</small></div><div class="metric"><strong>03</strong><small>Open requests</small></div></div><small style="color:#78879a;font-weight:800">VENDOR BOOK PREVIEW</small><div class="vendor"><span class="ico">P</span><span><b>Product supplier</b><small>Regular supply partner</small></span><span class="status">Connected</span></div><div class="vendor"><span class="ico" style="background:#eaf2fc;color:#286ca6">S</span><span><b>Facility services</b><small>Service provider</small></span><span class="status">Connected</span></div><div class="vendor"><span class="ico" style="background:#fff3dc;color:#b47b18">A</span><span><b>Equipment AMC</b><small>Annual maintenance</small></span><span class="status">Connected</span></div></div></div></div></div></section>
-<section class="pale" id="problem"><div class="wrap"><div class="head"><div class="kicker">The challenge</div><h2>Growing businesses shouldn't have to manage everything separately.</h2><p>Daily operations often spread across phone calls, messaging apps, spreadsheets, emails and disconnected software.</p></div><div class="cards"><article class="card"><div class="symbol">💬</div><h3>Scattered communication</h3><p>Orders, quotations and follow-ups are spread across calls, messages and email threads.</p></article><article class="card"><div class="symbol">📋</div><h3>Limited vendor visibility</h3><p>Supplier and service-provider information is maintained in separate files and contact lists.</p></article><article class="card"><div class="symbol">🔄</div><h3>Manual coordination</h3><p>Teams repeatedly chase updates and switch between tools to complete everyday tasks.</p></article></div></div></section>
-<section id="approach"><div class="wrap"><div class="head"><div class="kicker">Our approach</div><h2>One connected place for everyday business relationships.</h2><p>BharatOps aims to help businesses organise the relationships and workflows they already depend on.</p></div><div class="cards solution"><article class="card"><div class="kicker">01 / Organise</div><h3>A shared Vendor Book</h3><p>Bring existing product suppliers, service providers, AMC partners and contractors into one organised business directory.</p></article><article class="card"><div class="kicker">02 / Connect</div><h3>Connect existing businesses</h3><p>Request, accept and manage connections with the vendors and customers businesses already work with.</p></article><article class="card"><div class="kicker">03 / Operate</div><h3>Build towards connected workflows</h3><p>Create a foundation for sales, procurement, inventory, service coordination and AI-assisted business operations.</p></article></div></div></section>
-<section class="dark"><div class="wrap"><div class="head"><div class="kicker" style="color:#76deca">How the idea works</div><h2>A business network built around relationships that already exist.</h2><p>Start with the businesses you know. Organise the connections. Add useful workflows over time.</p></div><div class="steps"><div class="step"><b>01 · Add</b>Add existing suppliers, customers and service partners.</div><div class="step"><b>02 · Connect</b>Send and accept business connection requests.</div><div class="step"><b>03 · Organise</b>View relationships in one business Vendor Book.</div><div class="step"><b>04 · Expand</b>Build towards connected operational workflows.</div></div></div></section>
-<section id="who"><div class="wrap"><div class="head"><div class="kicker">Who we serve</div><h2>Designed around the wider MSME ecosystem.</h2><p>Our initial focus is distributors and wholesalers, alongside the businesses that buy from and work with them.</p></div><div class="audiences"><div class="aud"><span>🏭</span>Distributors & wholesalers</div><div class="aud"><span>🏢</span>Trading businesses</div><div class="aud"><span>🍽️</span>Restaurants & hotels</div><div class="aud"><span>🏥</span>Hospitals & institutions</div><div class="aud"><span>🎓</span>Schools & colleges</div><div class="aud"><span>🧰</span>Service providers</div><div class="aud"><span>📦</span>Product suppliers</div><div class="aud"><span>🏗️</span>Maintenance partners</div></div></div></section>
-<section class="pale" id="vision"><div class="wrap"><div class="head"><div class="kicker">Our vision</div><h2>A focused path towards an MSME Business Operating System.</h2><p>We plan to build in stages, validating practical value with businesses as the platform evolves.</p></div><div class="road"><div class="roaditem"><span class="num">1</span><div><b>Business and vendor foundation</b><p>Business profiles, categories, vendor records and customer relationships.</p></div></div><div class="roaditem"><span class="num">2</span><div><b>Connected Vendor Book</b><p>Business connection requests, approvals, search and relationship management.</p></div></div><div class="roaditem"><span class="num">3</span><div><b>Everyday transaction workflows</b><p>Progress towards enquiries, quotations, orders and service coordination.</p></div></div><div class="roaditem"><span class="num">4</span><div><b>Intelligence and integrations</b><p>Introduce useful insights, AI assistance and relevant business-system integrations over time.</p></div></div></div><p class="note" style="text-align:center;margin-top:20px">These are proposed roadmap capabilities. BharatOps is currently at an early stage of product development.</p></div></section>
-<section><div class="wrap"><div class="banner"><div><h2>Let's make business operations simpler.</h2><p>We welcome conversations with MSMEs, distributors, wholesalers, institutions and ecosystem partners who want to help shape more connected business operations.</p></div><a class="btn" href="#contact">Start a conversation →</a></div></section>
-<section class="pale" id="contact"><div class="wrap contactgrid"><div><div class="kicker">Contact</div><h2>Have a business challenge worth solving together?</h2><p>Tell us about your organisation and the workflows you would like to simplify. We'd be glad to hear from you.</p></div><form id="contactForm"><div class="row"><div class="field"><label for="name">Your name</label><input id="name" required placeholder="Full name"></div><div class="field"><label for="company">Organisation</label><input id="company" placeholder="Company / organisation"></div></div><div class="row"><div class="field"><label for="email">Email address</label><input id="email" type="email" required placeholder="you@company.com"></div><div class="field"><label for="type">I am a</label><select id="type"><option>Business / MSME</option><option>Distributor / Wholesaler</option><option>Restaurant / Hotel</option><option>Hospital / Institution</option><option>Service provider</option><option>Investor / Ecosystem partner</option><option>Other</option></select></div></div><div class="field"><label for="message">How can we connect?</label><textarea id="message" required placeholder="Share a little about your business or enquiry..."></textarea></div><button class="btn" type="submit">Prepare email enquiry →</button><p class="hint">This form opens your email application with your message prepared. It does not store or submit information on this website.</p></form></div></section>
-</main><footer><div class="wrap foot"><div><b>BHARATOPS</b><br><small>The Business Operating System for Indian MSMEs.</small></div><small>© <span id="year"></span> BharatOps. All rights reserved.</small></div></footer>
-<script>
-const CONTACT_EMAIL="rohitmccurtis@gmail.com";
-const menu=document.getElementById("menu"),links=document.getElementById("links");
-menu.addEventListener("click",()=>links.classList.toggle("open"));
-links.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>links.classList.remove("open")));
-document.getElementById("year").textContent=new Date().getFullYear();
-document.getElementById("contactForm").addEventListener("submit",e=>{e.preventDefault();if(!CONTACT_EMAIL || CONTACT_EMAIL==="YOUR_EMAIL@example.com"){alert("Please add your contact email in index.html before using the contact form.");return;}const v=id=>document.getElementById(id).value;const subject=encodeURIComponent("BharatOps website enquiry — "+v("name"));const body=encodeURIComponent("Name: "+v("name")+"\nOrganisation: "+v("company")+"\nEmail: "+v("email")+"\nType: "+v("type")+"\n\nMessage:\n"+v("message"));location.href="mailto:"+CONTACT_EMAIL+"?subject="+subject+"&body="+body;});
-</script></body></html>
+  <!-- Typeface: Bricolage Grotesque (free, Google Fonts). If it can't load, the page falls back to the system font. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap">
+
+  <script>
+    /* Adds "js" and (unless the visitor prefers reduced motion) "anim" so the hero animation is optional. */
+    (function(){var d=document.documentElement;d.classList.add('js');
+    if(!window.matchMedia||!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('anim');}})();
+  </script>
+
+  <style>
+    /* =====================================================================
+       BharatOps  |  design tokens
+       ===================================================================== */
+    :root{
+      --ink:#0C2340;        /* deepest navy: dark bands, headings */
+      --navy:#123B66;       /* brand navy */
+      --leaf:#159B72;       /* brand green: lines, dots, icons */
+      --leaf-deep:#0B7A57;  /* green that passes contrast for text and buttons */
+      --saffron:#F39A1B;    /* brand saffron: ribbon, margin line, small marks */
+      --paper:#F4F7FA;      /* quiet section background */
+      --line:#DCE5EE;       /* hairlines */
+      --text:#1B2B3F;
+      --muted:#586A7E;
+      --font:"Bricolage Grotesque",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+      --wrap:1160px;
+      --gut:clamp(20px,4vw,40px);
+      color-scheme:light;
+    }
+
+    /* =====================================================================
+       Base
+       ===================================================================== */
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+    body{margin:0;background:#fff;color:var(--text);font-family:var(--font);font-size:1.0625rem;line-height:1.6;font-optical-sizing:auto;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+    [hidden]{display:none!important}
+    h1,h2,h3,p,ul,ol,dl,dd{margin:0}
+    ul,ol{padding:0;list-style:none}
+    a{color:inherit;text-decoration:none}
+    img,svg{max-width:100%}
+    button{font:inherit}
+    .wrap{width:min(var(--wrap),calc(100% - 2*var(--gut)));margin-inline:auto}
+    .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+    :focus-visible{outline:3px solid var(--navy);outline-offset:3px;border-radius:4px}
+    .skip{position:absolute;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:8px;transition:top .15s}
+    .skip:focus{top:12px}
+
+    h1,h2,h3{color:var(--ink);font-weight:700;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+    h1{font-size:clamp(2.7rem,1.2rem + 5.6vw,5rem);letter-spacing:-.035em;line-height:1}
+    h2{font-size:clamp(1.9rem,1.1rem + 2.6vw,3.1rem);letter-spacing:-.028em}
+    h3{font-size:1.2rem;letter-spacing:-.01em;line-height:1.25}
+    p{text-wrap:pretty}
+    .sub{color:var(--muted);font-size:1.125rem;max-width:34em;margin-top:1rem}
+    section{padding-block:clamp(64px,9vw,120px)}
+
+    /* icons: one shared line style, defined once in the sprite below */
+    .i{width:24px;height:24px;flex:none;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+    /* =====================================================================
+       Buttons
+       ===================================================================== */
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1.3rem;border-radius:10px;border:1.5px solid transparent;font-weight:600;font-size:.975rem;line-height:1;cursor:pointer;transition:background-color .15s,border-color .15s,color .15s}
+    .btn-primary{background:var(--leaf-deep);color:#fff}
+    .btn-primary:hover{background:#09654A}
+    .btn-ghost{background:transparent;color:var(--navy);border-color:#B6C6D7}
+    .btn-ghost:hover{border-color:var(--navy);background:#fff}
+
+    /* =====================================================================
+       Header
+       ===================================================================== */
+    .site-header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);-webkit-backdrop-filter:saturate(1.4) blur(10px);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+    .bar{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px}
+    .brand{display:flex;align-items:center;flex:none}
+    .brand-logo{height:44px;width:auto;display:block;object-fit:contain}
+    .wordmark{font-weight:800;font-size:1.45rem;letter-spacing:-.035em;color:var(--navy);line-height:1}
+    .wordmark b{font-weight:800;color:var(--leaf-deep)}
+    .nav{display:flex;gap:28px;font-size:.93rem;font-weight:550;color:#4A5C70}
+    .nav a{padding:6px 0;white-space:nowrap;transition:color .15s}
+    .nav a:hover{color:var(--leaf-deep)}
+    .nav a[aria-current="true"]{color:var(--ink);box-shadow:inset 0 -2px 0 var(--saffron)}
+    .menu-btn{display:none;width:44px;height:44px;align-items:center;justify-content:center;border:0;background:none;color:var(--navy);cursor:pointer;border-radius:10px}
+    .menu-btn .i{width:26px;height:26px}
+    .menu-btn .i-close{display:none}
+    .menu-btn[aria-expanded="true"] .i-open{display:none}
+    .menu-btn[aria-expanded="true"] .i-close{display:block}
+
+    /* =====================================================================
+       Hero
+       ===================================================================== */
+    .hero{padding-block:clamp(44px,7vw,96px) clamp(64px,9vw,112px)}
+    .hero-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:clamp(32px,5vw,72px);align-items:center}
+    .lead{font-size:clamp(1.08rem,1rem + .4vw,1.25rem);color:var(--muted);max-width:33em;margin-top:1.5rem}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem}
+    .fine{font-size:.85rem;color:var(--muted);margin-top:1.5rem;max-width:34em}
+
+    /* the Vendor Book illustration */
+    .stage{max-width:540px;width:100%;margin-inline:auto 0}
+    .book{position:relative;background:#fff;border:1px solid #D3DEEA;border-radius:8px 20px 20px 8px;padding:22px 22px 6px 46px;box-shadow:0 28px 50px -28px rgba(12,35,64,.45),0 2px 6px rgba(12,35,64,.06)}
+    .book::before{content:"";position:absolute;left:-1px;top:-1px;bottom:-1px;width:26px;background:var(--navy);border-radius:8px 0 0 8px}
+    .book::after{content:"";position:absolute;left:12px;top:20px;bottom:20px;width:2px;background:repeating-linear-gradient(to bottom,rgba(255,255,255,.5) 0 8px,transparent 8px 16px)}
+    .ribbon{position:absolute;top:-10px;right:38px;width:22px;height:60px;background:var(--saffron);clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
+    .book-title{font-size:1.35rem;font-weight:700;letter-spacing:-.02em;color:var(--ink);line-height:1.2}
+    .book-sub{font-size:.8rem;color:var(--muted);margin-top:2px}
+    .counts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:18px;padding:14px 0;border-block:1px solid var(--line)}
+    .counts div{display:flex;flex-direction:column-reverse}
+    .counts dd{font-size:1.7rem;font-weight:700;letter-spacing:-.03em;color:var(--ink);line-height:1.1}
+    .counts dt{font-size:.74rem;color:var(--muted);line-height:1.3}
+
+    .rows{margin:0}
+    .row{position:relative;height:68px}
+    .tidy{position:absolute;inset:0;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--line)}
+    .row:last-child .tidy{border-bottom:0}
+    .av{flex:0 0 38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:.8rem;letter-spacing:.02em}
+    .av.g{background:#E5F5EE;color:#0B7A57}
+    .av.b{background:#E6EEF9;color:#1F5FA8}
+    .av.a{background:#FFF0D9;color:#9A5600}
+    .who{min-width:0;flex:1}
+    .who b{display:block;font-weight:650;color:var(--ink);font-size:.98rem;line-height:1.25}
+    .who small{display:block;color:var(--muted);font-size:.8rem;line-height:1.35;margin-top:2px;}
+    .chip{flex:none;font-size:.72rem;font-weight:650;color:var(--leaf-deep);background:#E5F5EE;border-radius:99px;padding:.28rem .62rem}
+
+    /* the "before" notes that sit on top of each row until it is filed */
+    .raw{position:absolute;inset:6px 0;display:flex;align-items:center;gap:10px;padding:0 12px;border-radius:12px;font-size:.84rem;line-height:1.3;color:#1F2A37;box-shadow:0 10px 20px -10px rgba(12,35,64,.4),0 1px 2px rgba(12,35,64,.14);opacity:0;pointer-events:none}
+    .raw small{font-size:.7rem;color:#5C6B7A;white-space:nowrap}
+    .raw-wa{background:#DCF8C6;border-radius:12px 12px 12px 3px;justify-content:space-between}
+    .raw-wa span{text-wrap:balance}
+    .raw-call{background:#fff;border:1px solid #F0C9C9}
+    .raw-call .i{color:#D04545;width:22px;height:22px}
+    .raw-call b,.raw-mail b{display:block;font-weight:650}
+    .raw-sheet{background:#fff;border:1px solid #B9CDC1;padding:0;overflow:hidden;display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:0}
+    .raw-sheet span{display:grid;place-items:center;border-right:1px solid #D2E2D9;border-bottom:1px solid #D2E2D9;font-variant-numeric:tabular-nums;font-size:.8rem}
+    .raw-sheet span:nth-child(-n+3){background:#EAF3EE;color:#4B6A5A;font-size:.7rem;font-weight:600}
+    .raw-sheet span:nth-child(3n){border-right:0}
+    .raw-sheet span:nth-child(n+4){border-bottom:0}
+    .raw-note{background:#FFF3B3;font-style:italic}
+    .raw-mail{background:#fff;border:1px solid var(--line)}
+    .raw-mail .i{color:#6A7B8E;width:20px;height:20px}
+
+    .stage-foot{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:20px;padding-left:46px}
+    .stage-foot p{font-size:.85rem;color:var(--muted);max-width:30em;text-wrap:balance}
+    .replay{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1.5px solid #B6C6D7;border-radius:99px;background:#fff;color:var(--navy);font-size:.82rem;font-weight:600;cursor:pointer;transition:border-color .15s}
+    .replay:hover{border-color:var(--navy)}
+    .replay .i{width:16px;height:16px}
+
+    /* animation: only when the visitor has not asked for reduced motion */
+    .row{transition:transform .95s cubic-bezier(.22,.9,.25,1) calc(var(--i)*.11s)}
+    .raw{transition:opacity .35s ease calc(.2s + var(--i)*.11s),transform .6s ease calc(.2s + var(--i)*.11s)}
+    .tidy{transition:opacity .45s ease calc(.58s + var(--i)*.11s)}
+    .anim .stage:not(.is-settled) .row{transform:translate(calc(var(--dx)*var(--k,1)),calc(var(--dy)*var(--k,1))) rotate(var(--rot));transition-duration:.45s;transition-delay:0s}
+    .anim .stage:not(.is-settled) .raw{opacity:1;transition:opacity .3s ease,transform .3s ease}
+    .anim .stage:not(.is-settled) .tidy{opacity:0;transition:opacity .2s ease}
+    .anim .stage:not(.is-settled) .counts,.anim .stage:not(.is-settled) .book::before,.anim .stage:not(.is-settled) .ribbon{opacity:.25}
+    .counts,.book::before,.ribbon{transition:opacity .8s ease .5s}
+    .is-settled .raw{transform:scale(.96)}
+
+    /* =====================================================================
+       Problem  (ledger)
+       ===================================================================== */
+    .problem{background:var(--paper)}
+    .split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,96px);align-items:start}
+    .ledger{position:relative;border-top:1px solid #CBD7E3}
+    .ledger::before{content:"";position:absolute;left:70px;top:0;bottom:0;width:2px;background:rgba(243,154,27,.6)}
+    .ledger li{display:grid;grid-template-columns:70px 1fr;padding:28px 0;border-bottom:1px solid #CBD7E3}
+    .ledger .i{width:30px;height:30px;color:var(--navy);margin-top:2px}
+    .ledger div{padding-left:28px}
+    .ledger h3{margin-bottom:6px}
+    .ledger p{color:var(--muted);font-size:1rem}
+
+    /* =====================================================================
+       Approach  (dark band)
+       ===================================================================== */
+    .band{background:var(--ink);color:#fff;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px);background-size:100% 48px}
+    .band h2{color:#fff;max-width:17em}
+    .band-lead{color:#B7C6D8;font-size:clamp(1.1rem,1rem + .5vw,1.3rem);max-width:30em;margin-top:1.4rem}
+    .principles{display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(40px,6vw,72px);border-top:1px solid rgba(255,255,255,.18)}
+    .principles>div{padding:32px 32px 0 0}
+    .principles>div+div{padding-left:32px;border-left:1px solid rgba(255,255,255,.18)}
+    .principles .i{width:30px;height:30px;color:var(--saffron)}
+    .principles h3{color:#fff;margin-top:16px}
+    .principles p{color:#B7C6D8;font-size:.98rem;margin-top:8px}
+    .band :focus-visible{outline-color:#fff}
+
+    /* =====================================================================
+       How it works
+       ===================================================================== */
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0 32px;margin-top:clamp(40px,6vw,64px)}
+    .steps li{position:relative;padding-top:68px}
+    .steps li::before{content:"";position:absolute;top:21px;left:46px;right:-32px;height:2px;background:var(--line)}
+    .steps li:last-child::before{display:none}
+    .step-n{position:absolute;top:0;left:0;z-index:1;width:44px;height:44px;border-radius:50%;border:2px solid var(--navy);background:#fff;color:var(--navy);display:grid;place-items:center;font-weight:700}
+    .steps p{color:var(--muted);font-size:1rem;margin-top:8px;max-width:17em}
+
+    /* =====================================================================
+       Who it is for
+       ===================================================================== */
+    .who-sec{background:var(--paper)}
+    .sides{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:clamp(36px,5vw,56px)}
+    .side h3{font-size:.95rem;font-weight:600;letter-spacing:0;color:var(--muted);margin-bottom:10px}
+    .side ul{border-top:1px solid #CBD7E3}
+    .side li{display:flex;align-items:center;gap:16px;padding:17px 0;border-bottom:1px solid #CBD7E3;font-weight:600;color:var(--ink)}
+    .side .i{width:26px;height:26px;color:var(--leaf-deep)}
+    .link{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding-top:32px;color:var(--muted);font-size:.82rem;font-weight:600}
+    .link::before,.link::after{content:"";flex:1;border-left:2px dashed #AFC0D2}
+    .link .node{width:52px;height:52px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center}
+    .link .node .i{width:24px;height:24px}
+
+    /* =====================================================================
+       Vision (roadmap)
+       ===================================================================== */
+    .timeline{position:relative;padding-left:44px}
+    .timeline::before{content:"";position:absolute;left:11px;top:8px;bottom:36px;width:2px;background:var(--line)}
+    .timeline li{position:relative;padding-bottom:34px}
+    .timeline li::before{content:"";position:absolute;left:-44px;top:3px;width:24px;height:24px;border-radius:50%;background:#fff;border:2px solid var(--leaf)}
+    .stage-label{font-size:.82rem;font-weight:650;color:var(--leaf-deep)}
+    .timeline h3{margin-top:2px}
+    .timeline p{color:var(--muted);font-size:1rem;margin-top:6px;max-width:34em}
+    .note-box{margin-top:8px;padding:16px 18px;border:1px dashed #AFC0D2;border-radius:12px;color:var(--muted);font-size:.92rem;max-width:36em}
+
+    /* =====================================================================
+       FAQ
+       ===================================================================== */
+    .faq-sec{background:var(--paper)}
+    .faq{max-width:800px;margin:clamp(32px,5vw,48px) auto 0;border-top:1px solid #CBD7E3}
+    .faq details{border-bottom:1px solid #CBD7E3}
+    .faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;font-weight:650;font-size:1.1rem;color:var(--ink);letter-spacing:-.01em}
+    .faq summary::-webkit-details-marker{display:none}
+    .faq summary::after{content:"+";font-size:1.7rem;font-weight:400;line-height:1;color:var(--leaf-deep);transition:transform .2s}
+    .faq details[open] summary::after{transform:rotate(45deg)}
+    .faq details p{padding:0 48px 24px 0;color:var(--muted);max-width:60ch}
+    .faq-head{max-width:800px;margin-inline:auto}
+
+    /* =====================================================================
+       Contact
+       ===================================================================== */
+    .contact-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(32px,6vw,80px);align-items:start}
+    .form{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px);box-shadow:0 24px 44px -30px rgba(12,35,64,.3)}
+    .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .field{margin-bottom:14px}
+    label{display:block;font-size:.85rem;font-weight:600;color:var(--ink);margin-bottom:6px}
+    input,select,textarea{width:100%;padding:.8rem .9rem;border:1.5px solid #7C90A6;border-radius:10px;font:inherit;font-size:1rem;line-height:1.4;color:var(--text);background:#fff;transition:border-color .15s,box-shadow .15s}
+    select{appearance:none;-webkit-appearance:none;padding-right:2.6rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 7.5l5 5 5-5' fill='none' stroke='%23123B66' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .8rem center;background-size:18px}
+    textarea{min-height:120px;resize:vertical}
+    input:focus,select:focus,textarea:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 4px rgba(18,59,102,.16)}
+    .hint{font-size:.82rem;color:var(--muted);margin-top:14px}
+    .sent{margin-top:18px;padding:18px;border-radius:12px;background:#E9F6F0;border:1px solid #B8E0CF}
+    .sent strong{display:block;color:var(--ink);font-size:1.05rem}
+    .sent p{font-size:.92rem;color:#2F4A40;margin-top:4px}
+    .sent-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+    .sent-actions .btn{padding:.7rem 1rem;font-size:.9rem;background:#fff}
+
+    /* =====================================================================
+       Footer
+       ===================================================================== */
+    .footer{background:var(--ink);color:#B7C6D8;padding:52px 0 40px}
+    .foot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:24px 40px}
+    .footer .wordmark{color:#fff}
+    .footer .wordmark b{color:#58D3AB}
+    .footer p{font-size:.92rem;margin-top:10px;max-width:24em}
+    .foot-r{text-align:right;font-size:.88rem}
+    .foot-r a{display:inline-block;margin-top:8px;color:#fff;border-bottom:1px solid rgba(255,255,255,.4)}
+    .footer :focus-visible{outline-color:#fff}
+
+    /* =====================================================================
+       Tablet
+       ===================================================================== */
+    @media (max-width:960px){
+      .hero-grid,.split,.contact-grid{grid-template-columns:1fr}
+      .stage{margin-inline:auto;max-width:560px}
+      .steps{grid-template-columns:1fr 1fr;gap:40px 32px}
+      .steps li:nth-child(2)::before{display:none}
+      .principles{grid-template-columns:1fr}
+      .principles>div,.principles>div+div{padding:28px 0 28px;border-left:0}
+      .principles>div+div{border-top:1px solid rgba(255,255,255,.18)}
+      .nav{gap:20px}
+    }
+
+    /* =====================================================================
+       Mobile menu + small screens
+       ===================================================================== */
+    @media (max-width:940px){
+      .menu-btn{display:inline-flex}
+      .nav-cta{display:none}
+      .nav{position:absolute;top:100%;left:0;right:0;display:none;flex-direction:column;gap:0;padding:6px var(--gut) 16px;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(12,35,64,.3);font-size:1.05rem}
+      .nav.open{display:flex}
+      .nav a{padding:14px 0;border-bottom:1px solid var(--line)}
+      .nav a[aria-current="true"]{box-shadow:none;color:var(--leaf-deep)}
+    }
+    @media (max-width:820px){
+      .sides{grid-template-columns:1fr}
+      .link{flex-direction:row;padding:4px 0}
+      .link::before,.link::after{border-left:0;border-top:2px dashed #AFC0D2}
+    }
+    @media (max-width:560px){
+      .stage{--k:.45}
+      .book{padding:20px 16px 4px 40px}
+      .book::before{width:22px}
+      .book::after{left:10px}
+      .ribbon{right:22px}
+      .stage-foot{padding-left:40px}
+      .steps{grid-template-columns:1fr;gap:0}
+      .steps li{padding:0 0 34px 68px}
+      .steps li::before{display:block;top:46px;bottom:0;left:21px;right:auto;width:2px;height:auto}
+      .steps li:last-child::before{display:none}
+      .steps li:nth-child(2)::before{display:block}
+      .step-n{top:0}
+      .row2{grid-template-columns:1fr}
+      .ledger::before{left:52px}
+      .ledger li{grid-template-columns:52px 1fr}
+      .ledger div{padding-left:20px}
+      .faq details p{padding-right:0}
+      .foot-r{text-align:left}
+      .chip{font-size:0;width:10px;height:10px;padding:0;border-radius:50%;background:var(--leaf)}
+    }
+
+    @media (prefers-reduced-motion:reduce){
+      html{scroll-behavior:auto}
+      *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important}
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ===== Icon sprite (drawn once, reused below) ===== -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4 3.5V16h-.5A1.5 1.5 0 0 1 4 14.5z"/><path d="M8 8.5h8M8 12h5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><rect x="5" y="3.5" width="14" height="17" rx="2"/><path d="M9 3.5v17M12.5 8h3.5M12.5 12h3.5"/></symbol>
+    <symbol id="i-loop" viewBox="0 0 24 24"><path d="M20 11a8 8 0 0 0-14.5-4.2L4 8.5"/><path d="M4 4v4.5h4.5"/><path d="M4 13a8 8 0 0 0 14.5 4.2L20 15.5"/><path d="M20 20v-4.5h-4.5"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3A4 4 0 0 0 13 5.3l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3A4 4 0 0 0 11 18.7l1-1"/></symbol>
+    <symbol id="i-grow" viewBox="0 0 24 24"><path d="M4 19.5h16"/><path d="M6.5 16V12M12 16V8.5M17.5 16V5"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6.5h11V16H3z"/><path d="M14 9.5h4l3 3.2V16h-7z"/><circle cx="7.5" cy="17.7" r="1.8"/><circle cx="17" cy="17.7" r="1.8"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9.5 5.5 4.5h13L20 9.5"/><path d="M4 9.5c0 1.4 1.1 2.5 2.5 2.5S9 10.9 9 9.5M9 9.5c0 1.4 1.3 2.5 3 2.5s3-1.1 3-2.5M15 9.5c0 1.4 1.1 2.5 2.5 2.5S20 10.9 20 9.5"/><path d="M5.5 12v8h13v-8"/><path d="M10 20v-4.5h4V20"/></symbol>
+    <symbol id="i-utensils" viewBox="0 0 24 24"><path d="M5 3.5v4.5a2 2 0 0 0 4 0V3.5M7 10v10.5"/><path d="M16.5 3.5c-2 1.5-3 4-3 7h3v10"/></symbol>
+    <symbol id="i-hospital" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M12 8v8M8 12h8"/></symbol>
+    <symbol id="i-cap" viewBox="0 0 24 24"><path d="m2.5 9.5 9.5-4.5 9.5 4.5-9.5 4.5z"/><path d="M6.5 11.8v4c0 1.4 2.5 2.7 5.5 2.7s5.5-1.3 5.5-2.7v-4"/><path d="M21.5 9.5v5"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 4.5a4.5 4.5 0 0 0-4.2 6L4.6 16.2a2.1 2.1 0 0 0 3 3l5.7-5.7a4.5 4.5 0 0 0 6-4.2l-2.8 2.8-2.4-.5-.5-2.4z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M12 3 20 7.5v9L12 21 4 16.5v-9z"/><path d="M4 7.5 12 12l8-4.5M12 12v9"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="6.6"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 4h3L11 8l-2 1.3a10 10 0 0 0 4.7 4.7L15 12l4 1.5v3A2.5 2.5 0 0 1 16.5 19 12.5 12.5 0 0 1 4 6.5 2.5 2.5 0 0 1 6.5 4z"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24"><path d="m20 11-8.5 8.5a5 5 0 0 1-7-7L13 4a3.3 3.3 0 0 1 4.7 4.7l-8.6 8.6a1.7 1.7 0 0 1-2.4-2.4L14 8.5"/></symbol>
+    <symbol id="i-replay" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5"/><path d="M4 4v4h4"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="BharatOps, back to top">
+        <!-- Keep your logo file in the same folder as index.html. It tries "bharatops-logo.png", then "bharatops-logo.png.png", then shows the text wordmark. -->
+        <img class="brand-logo" src="bharatops-logo.png" alt="BharatOps" height="44"
+             onerror="if(!this.dataset.r){this.dataset.r='1';this.src='bharatops-logo.png.png';}else{this.hidden=true;this.nextElementSibling.hidden=false;}">
+        <span class="wordmark" hidden>Bharat<b>Ops</b></span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main">
+        <a href="#problem">The problem</a>
+        <a href="#approach">Our approach</a>
+        <a href="#who">Who we serve</a>
+        <a href="#vision">Our vision</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="btn btn-primary nav-cta" href="#contact">Get in touch</a>
+      <button class="menu-btn" id="menu" type="button" aria-label="Open menu" aria-controls="nav" aria-expanded="false">
+        <svg class="i i-open" aria-hidden="true"><use href="#i-menu"/></svg>
+        <svg class="i i-close" aria-hidden="true"><use href="#i-x"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+
+        <div class="hero-copy">
+          <h1>Business operations, connected.</h1>
+          <p class="lead">BharatOps is building a simpler business operating platform that brings customers, suppliers and everyday workflows together, so growing businesses can move beyond scattered tools and manual coordination.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#contact">Talk to us</a>
+            <a class="btn btn-ghost" href="#approach">See our approach</a>
+          </div>
+          <p class="fine">An early-stage technology initiative focused on practical, connected operations for Indian MSMEs.</p>
+        </div>
+
+        <div>
+          <div class="stage" id="stage" role="group" aria-label="Concept preview: scattered messages, calls and sheets organised into one Vendor Book">
+            <div class="book">
+              <span class="ribbon" aria-hidden="true"></span>
+              <p class="book-title">Vendor Book</p>
+              <p class="book-sub">Concept preview · sample data</p>
+
+              <dl class="counts">
+                <div><dt>Product suppliers</dt><dd>08</dd></div>
+                <div><dt>Service partners</dt><dd>05</dd></div>
+                <div><dt>Open requests</dt><dd>03</dd></div>
+              </dl>
+
+              <ol class="rows">
+                <li class="row" style="--i:0;--dx:-30px;--dy:-4px;--rot:-3deg">
+                  <div class="raw raw-wa" aria-hidden="true"><span>Sir, 20 carton water kal tak bhej do</span><small>10:42 ✓✓</small></div>
+                  <div class="tidy"><span class="av g">ST</span><span class="who"><b>Sharma Traders</b><small>Product supplier · Order: 20 cartons, due Friday</small></span><span class="chip">Connected</span></div>
+                </li>
+                <li class="row" style="--i:1;--dx:26px;--dy:6px;--rot:2.5deg">
+                  <div class="raw raw-call" aria-hidden="true"><svg class="i"><use href="#i-phone"/></svg><span><b>Missed call</b><small>Gupta Facility · 3 times</small></span></div>
+                  <div class="tidy"><span class="av b">GF</span><span class="who"><b>Gupta Facility Services</b><small>Service partner · Quote requested</small></span><span class="chip">Connected</span></div>
+                </li>
+                <li class="row" style="--i:2;--dx:-18px;--dy:0px;--rot:-1.5deg">
+                  <div class="raw raw-sheet" aria-hidden="true"><span>Inv no</span><span>Amount</span><span>Paid?</span><span>1042</span><span>42,500</span><span>??</span></div>
+                  <div class="tidy"><span class="av a">KP</span><span class="who"><b>Kumar Packaging</b><small>Product supplier · Invoice ₹42,500, payment pending</small></span><span class="chip">Connected</span></div>
+                </li>
+                <li class="row" style="--i:3;--dx:32px;--dy:8px;--rot:2.5deg">
+                  <div class="raw raw-note" aria-hidden="true"><span>Challan 1187: 18 of 20 mila, baaki kal</span></div>
+                  <div class="tidy"><span class="av g">SD</span><span class="who"><b>Singh Distributors</b><small>Product supplier · Delivered 18 of 20</small></span><span class="chip">Connected</span></div>
+                </li>
+                <li class="row" style="--i:4;--dx:-26px;--dy:6px;--rot:-2deg">
+                  <div class="raw raw-mail" aria-hidden="true"><svg class="i"><use href="#i-clip"/></svg><span><b>Re: Re: Fwd: Quote</b><small>Quotation_final_v3.pdf</small></span></div>
+                  <div class="tidy"><span class="av b">PC</span><span class="who"><b>Patel Cooling AMC</b><small>AMC partner · Renewal due in March</small></span><span class="chip">Connected</span></div>
+                </li>
+              </ol>
+            </div>
+
+            <div class="stage-foot">
+              <p>Scattered chats, calls and sheets become one Vendor Book.</p>
+              <button class="replay" id="replay" type="button"><svg class="i" aria-hidden="true"><use href="#i-replay"/></svg>Replay</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ================= PROBLEM ================= -->
+    <section class="problem" id="problem">
+      <div class="wrap split">
+        <div>
+          <h2>Growing businesses shouldn’t have to manage everything separately.</h2>
+          <p class="sub">Daily operations often spread across phone calls, messaging apps, spreadsheets, emails and disconnected software.</p>
+        </div>
+        <ul class="ledger">
+          <li>
+            <svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>
+            <div><h3>Scattered communication</h3><p>Orders, quotations and follow-ups are spread across calls, messages and email threads.</p></div>
+          </li>
+          <li>
+            <svg class="i" aria-hidden="true"><use href="#i-book"/></svg>
+            <div><h3>Limited vendor visibility</h3><p>Supplier and service-provider information is maintained in separate files and contact lists.</p></div>
+          </li>
+          <li>
+            <svg class="i" aria-hidden="true"><use href="#i-loop"/></svg>
+            <div><h3>Manual coordination</h3><p>Teams repeatedly chase updates and switch between tools to complete everyday tasks.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= APPROACH (dark band) ================= -->
+    <section class="band" id="approach">
+      <div class="wrap">
+        <h2>A business network built around relationships that already exist.</h2>
+        <p class="band-lead">Start with the businesses you know. Organise the connections. Add useful workflows over time.</p>
+        <div class="principles">
+          <div>
+            <svg class="i" aria-hidden="true"><use href="#i-link"/></svg>
+            <h3>Keep the suppliers you trust</h3>
+            <p>Bring in the product suppliers, service providers, AMC partners and contractors you already work with.</p>
+          </div>
+          <div>
+            <svg class="i" aria-hidden="true"><use href="#i-book"/></svg>
+            <h3>See everything in one place</h3>
+            <p>A shared Vendor Book replaces scattered files and contact lists.</p>
+          </div>
+          <div>
+            <svg class="i" aria-hidden="true"><use href="#i-grow"/></svg>
+            <h3>Grow into workflows</h3>
+            <p>Add sales, procurement, inventory and service coordination over time, with AI assistance where it helps.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= HOW IT WORKS ================= -->
+    <section id="how">
+      <div class="wrap">
+        <h2>One connected place for everyday business relationships.</h2>
+        <p class="sub">BharatOps aims to help businesses organise the relationships and workflows they already depend on.</p>
+        <ol class="steps">
+          <li><span class="step-n">1</span><h3>Add</h3><p>Add existing suppliers, customers and service partners.</p></li>
+          <li><span class="step-n">2</span><h3>Connect</h3><p>Send and accept business connection requests.</p></li>
+          <li><span class="step-n">3</span><h3>Organise</h3><p>View relationships in one business Vendor Book.</p></li>
+          <li><span class="step-n">4</span><h3>Expand</h3><p>Build towards connected operational workflows.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= WHO WE SERVE ================= -->
+    <section class="who-sec" id="who">
+      <div class="wrap">
+        <h2>Designed around the wider MSME ecosystem.</h2>
+        <p class="sub">Our initial focus is distributors and wholesalers, alongside the businesses that buy from and work with them.</p>
+        <div class="sides">
+          <div class="side">
+            <h3>Businesses that buy</h3>
+            <ul>
+              <li><svg class="i" aria-hidden="true"><use href="#i-utensils"/></svg>Restaurants &amp; hotels</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-hospital"/></svg>Hospitals &amp; institutions</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-cap"/></svg>Schools &amp; colleges</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-store"/></svg>Trading businesses</li>
+            </ul>
+          </div>
+          <div class="link" aria-hidden="true"><span class="node"><svg class="i"><use href="#i-link"/></svg></span>Connected</div>
+          <div class="side">
+            <h3>Businesses that supply and serve</h3>
+            <ul>
+              <li><svg class="i" aria-hidden="true"><use href="#i-truck"/></svg>Distributors &amp; wholesalers</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-box"/></svg>Product suppliers</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-wrench"/></svg>Service providers</li>
+              <li><svg class="i" aria-hidden="true"><use href="#i-gear"/></svg>Maintenance partners</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VISION ================= -->
+    <section id="vision">
+      <div class="wrap split">
+        <div>
+          <h2>A focused path towards an MSME Business Operating System.</h2>
+          <p class="sub">We plan to build in stages, validating practical value with businesses as the platform evolves.</p>
+        </div>
+        <div>
+          <ol class="timeline">
+            <li><span class="stage-label">Stage 1</span><h3>Business and vendor foundation</h3><p>Business profiles, categories, vendor records and customer relationships.</p></li>
+            <li><span class="stage-label">Stage 2</span><h3>Connected Vendor Book</h3><p>Business connection requests, approvals, search and relationship management.</p></li>
+            <li><span class="stage-label">Stage 3</span><h3>Everyday transaction workflows</h3><p>Progress towards enquiries, quotations, orders and service coordination.</p></li>
+            <li><span class="stage-label">Stage 4</span><h3>Intelligence and integrations</h3><p>Introduce useful insights, AI assistance and relevant business-system integrations over time.</p></li>
+          </ol>
+          <p class="note-box">These are proposed roadmap capabilities. BharatOps is currently at an early stage of product development.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FAQ ================= -->
+    <section class="faq-sec" id="faq">
+      <div class="wrap">
+        <div class="faq-head"><h2>Common questions</h2></div>
+        <div class="faq">
+          <details>
+            <summary>Is BharatOps a marketplace?</summary>
+            <p>No. BharatOps starts with the suppliers, customers and service partners a business already works with. The idea is to organise and connect those relationships, not replace them.</p>
+          </details>
+          <details>
+            <summary>Is the product live yet?</summary>
+            <p>Not yet. BharatOps is at an early stage of product development. We are talking with MSMEs, distributors, wholesalers and institutions to shape what we build first.</p>
+          </details>
+          <details>
+            <summary>Who is it for first?</summary>
+            <p>Distributors and wholesalers, and the restaurants, hotels, hospitals, schools and other businesses that buy from and work with them.</p>
+          </details>
+          <details>
+            <summary>Will my suppliers need to change how they work?</summary>
+            <p>We are designing for as little change as possible. Suppliers you already trust are invited to connect, and workflows are added gradually, shaped with early partners.</p>
+          </details>
+          <details>
+            <summary>How can I get involved?</summary>
+            <p>Send us a note using the form below. We welcome conversations with MSMEs, distributors, wholesalers, institutions and ecosystem partners.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h2>Have a business challenge worth solving together?</h2>
+          <p class="sub">Tell us about your organisation and the workflows you would like to simplify. We welcome conversations with MSMEs, distributors, wholesalers, institutions and ecosystem partners who want to help shape more connected business operations.</p>
+        </div>
+
+        <form class="form" id="contactForm">
+          <div class="row2">
+            <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" required placeholder="Full name"></div>
+            <div class="field"><label for="company">Organisation</label><input id="company" name="company" autocomplete="organization" placeholder="Company / organisation"></div>
+          </div>
+          <div class="row2">
+            <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="you@company.com"></div>
+            <div class="field">
+              <label for="type">I am a</label>
+              <select id="type" name="type">
+                <option>Business / MSME</option>
+                <option>Distributor / Wholesaler</option>
+                <option>Restaurant / Hotel</option>
+                <option>Hospital / Institution</option>
+                <option>Service provider</option>
+                <option>Investor / Ecosystem partner</option>
+                <option>Other</option>
+              </select>
+            </div>
+          </div>
+          <div class="field"><label for="message">How can we connect?</label><textarea id="message" name="message" required placeholder="Share a little about your business or enquiry..."></textarea></div>
+          <button class="btn btn-primary" type="submit">Send enquiry</button>
+          <p class="hint" id="formHint">Your email app will open with this message ready to send. Nothing is stored on this website.</p>
+          <noscript><p class="hint">Please turn on JavaScript to use this form, or email us directly.</p></noscript>
+
+          <div class="sent" id="sent" role="status" aria-live="polite" hidden>
+            <strong id="sentTitle">Your message is ready to send.</strong>
+            <p id="sentText">Your email app should open now. If it doesn’t, use one of these options.</p>
+            <div class="sent-actions" id="sentActions">
+              <a class="btn btn-ghost" id="mailtoLink" href="#">Open email app</a>
+              <a class="btn btn-ghost" id="gmailLink" href="#" target="_blank" rel="noopener">Open in Gmail</a>
+              <button class="btn btn-ghost" id="copyBtn" type="button">Copy message</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="wrap foot">
+      <div>
+        <span class="wordmark">Bharat<b>Ops</b></span>
+        <p>The Business Operating System for Indian MSMEs.</p>
+      </div>
+      <div class="foot-r">
+        <div>© <span id="year"></span> BharatOps. All rights reserved.</div>
+        <a href="#home">Back to top</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ---- Settings you may want to change ---------------------------------
+         CONTACT_EMAIL : where enquiries are sent.
+         FORM_ENDPOINT : optional. Paste a Formspree (or similar) URL here and the form
+                         will send enquiries directly, with no email app needed.
+                         Leave it empty to keep the email-app method. */
+      var CONTACT_EMAIL = "rohitmccurtis@gmail.com";
+      var FORM_ENDPOINT = "";
+
+      var $ = function (id) { return document.getElementById(id); };
+
+      /* ---- Mobile menu ---- */
+      var menuBtn = $("menu"), nav = $("nav");
+      function setMenu(open) {
+        nav.classList.toggle("open", open);
+        menuBtn.setAttribute("aria-expanded", String(open));
+        menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+      }
+      menuBtn.addEventListener("click", function () { setMenu(!nav.classList.contains("open")); });
+      nav.addEventListener("click", function (e) { if (e.target.closest("a")) setMenu(false); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+      /* ---- Footer year ---- */
+      $("year").textContent = new Date().getFullYear();
+
+      /* ---- Highlight the current section in the menu ---- */
+      var navLinks = Array.prototype.slice.call(document.querySelectorAll(".nav a"));
+      if ("IntersectionObserver" in window) {
+        var navIO = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            navLinks.forEach(function (a) {
+              if (a.getAttribute("href") === "#" + en.target.id) a.setAttribute("aria-current", "true");
+              else a.removeAttribute("aria-current");
+            });
+          });
+        }, { rootMargin: "-45% 0px -50% 0px" });
+        Array.prototype.forEach.call(document.querySelectorAll("main section[id]"), function (s) { navIO.observe(s); });
+      }
+
+      /* ---- Hero: scattered notes settle into the Vendor Book ---- */
+      var stage = $("stage"), replayBtn = $("replay");
+      var animOn = document.documentElement.classList.contains("anim");
+      var timer = null, started = false;
+      function settle() { stage.classList.add("is-settled"); }
+      function play() {
+        clearTimeout(timer);
+        stage.classList.remove("is-settled");
+        timer = setTimeout(settle, 1300);
+      }
+      try {
+        if (animOn) {
+          if ("IntersectionObserver" in window) {
+            var stageIO = new IntersectionObserver(function (entries) {
+              entries.forEach(function (en) {
+                if (en.isIntersecting && !started) { started = true; timer = setTimeout(settle, 1300); stageIO.disconnect(); }
+              });
+            }, { threshold: 0.35 });
+            stageIO.observe(stage);
+          } else { timer = setTimeout(settle, 1500); }
+          replayBtn.addEventListener("click", function () { started = true; play(); });
+        } else {
+          replayBtn.hidden = true;
+        }
+      } catch (err) { settle(); }
+
+      /* ---- Contact form ---- */
+      var form = $("contactForm"), sent = $("sent");
+      if (FORM_ENDPOINT) { $("formHint").textContent = "We will reply to the email address you provide."; }
+      var currentMessage = "";
+      function val(id) { return $(id).value.trim(); }
+
+      function showSent(title, text, withFallbacks, mailto, gmail) {
+        $("sentTitle").textContent = title;
+        $("sentText").textContent = text;
+        $("sentActions").hidden = !withFallbacks;
+        if (withFallbacks) { $("mailtoLink").href = mailto; $("gmailLink").href = gmail; }
+        sent.hidden = false;
+      }
+
+      form.addEventListener("submit", function (e) {
+        e.preventDefault();
+        if (!CONTACT_EMAIL || CONTACT_EMAIL.indexOf("@") < 1) {
+          alert("Please set CONTACT_EMAIL near the bottom of index.html before using the contact form.");
+          return;
+        }
+        var subject = "BharatOps website enquiry \u2014 " + val("name");
+        var body = "Name: " + val("name") + "\n" +
+                   "Organisation: " + val("company") + "\n" +
+                   "Email: " + val("email") + "\n" +
+                   "Type: " + val("type") + "\n\n" +
+                   "Message:\n" + val("message");
+        currentMessage = "To: " + CONTACT_EMAIL + "\nSubject: " + subject + "\n\n" + body;
+
+        if (FORM_ENDPOINT) {
+          fetch(FORM_ENDPOINT, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", "Accept": "application/json" },
+            body: JSON.stringify({ name: val("name"), company: val("company"), email: val("email"), type: val("type"), message: val("message") })
+          }).then(function (r) {
+            if (!r.ok) throw new Error("bad response");
+            form.reset();
+            showSent("Thank you. Your message has been sent.", "We will get back to you soon.", false);
+          }).catch(function () {
+            showSent("We could not send that just now.", "Please use one of these options instead.", true,
+              "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body),
+              "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(CONTACT_EMAIL) + "&su=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body));
+          });
+          return;
+        }
+
+        var mailto = "mailto:" + CONTACT_EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        var gmail = "https://mail.google.com/mail/?view=cm&fs=1&to=" + encodeURIComponent(CONTACT_EMAIL) + "&su=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+        showSent("Your message is ready to send.", "Your email app should open now. If it doesn’t, use one of these options.", true, mailto, gmail);
+        window.location.href = mailto;
+      });
+
+      $("copyBtn").addEventListener("click", function () {
+        var btn = this;
+        function done() { btn.textContent = "Copied"; setTimeout(function () { btn.textContent = "Copy message"; }, 2000); }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(currentMessage).then(done, fallbackCopy);
+        } else { fallbackCopy(); }
+        function fallbackCopy() {
+          var t = document.createElement("textarea");
+          t.value = currentMessage; t.style.position = "fixed"; t.style.opacity = "0";
+          document.body.appendChild(t); t.select();
+          try { document.execCommand("copy"); done(); } catch (e) {}
+          document.body.removeChild(t);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
